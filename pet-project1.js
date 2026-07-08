@@ -20,7 +20,7 @@ const personalMovieDB = {
 
 function rememberMyFilms() {
     for (let i = 0; i < 2; i++) {
-        const film = prompt('Один из последних просмотренных фильмов?',''),
+        const film = prompt('Один из последних просмотренных фильмов?','').trim(),
             score = prompt('На сколько оцените его?','');
 
         if (film != null && score != null && film != '' && score != '' && film.length < 50) {
